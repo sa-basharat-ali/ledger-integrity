@@ -136,8 +136,8 @@ weeks while reporting healthy. I shipped a six-fix package on a four-stage rollo
 built the ETL observability that would have caught it, which caught two more real issues on
 its first production run.
 
-Before that I built fraud detection and merchant risk models at Geidea, Saudi Arabia's
-largest payments processor: 40,000+ merchants, 400,000+ POS terminals, over a million transactions a
+Before that I built fraud detection and merchant risk models at Geidea, a major
+Saudi payments processor: 40,000+ merchants, 400,000+ POS terminals, over a million transactions a
 day.
 
 The reason this project is about reconciliation specifically is that the retail version and
